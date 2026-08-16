@@ -1,0 +1,7 @@
+{
+  "name": "taller-geometria",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
